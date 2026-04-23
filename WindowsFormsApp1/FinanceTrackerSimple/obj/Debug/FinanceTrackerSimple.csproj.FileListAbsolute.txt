@@ -1,0 +1,11 @@
+C:\Users\ilasa\Desktop\практички 05.02 готовые\05.01 П-р 3\WindowsFormsApp1\FinanceTrackerSimple\bin\Debug\FinanceTrackerSimple.exe.config
+C:\Users\ilasa\Desktop\практички 05.02 готовые\05.01 П-р 3\WindowsFormsApp1\FinanceTrackerSimple\bin\Debug\FinanceTrackerSimple.exe
+C:\Users\ilasa\Desktop\практички 05.02 готовые\05.01 П-р 3\WindowsFormsApp1\FinanceTrackerSimple\bin\Debug\FinanceTrackerSimple.pdb
+C:\Users\ilasa\Desktop\практички 05.02 готовые\05.01 П-р 3\WindowsFormsApp1\FinanceTrackerSimple\obj\Debug\FinanceTrackerSimple.csproj.AssemblyReference.cache
+C:\Users\ilasa\Desktop\практички 05.02 готовые\05.01 П-р 3\WindowsFormsApp1\FinanceTrackerSimple\obj\Debug\FinanceTrackerSimple.Forms.AddTransactionForm.resources
+C:\Users\ilasa\Desktop\практички 05.02 готовые\05.01 П-р 3\WindowsFormsApp1\FinanceTrackerSimple\obj\Debug\FinanceTrackerSimple.MainForm.resources
+C:\Users\ilasa\Desktop\практички 05.02 готовые\05.01 П-р 3\WindowsFormsApp1\FinanceTrackerSimple\obj\Debug\FinanceTrackerSimple.Properties.Resources.resources
+C:\Users\ilasa\Desktop\практички 05.02 готовые\05.01 П-р 3\WindowsFormsApp1\FinanceTrackerSimple\obj\Debug\FinanceTrackerSimple.csproj.GenerateResource.cache
+C:\Users\ilasa\Desktop\практички 05.02 готовые\05.01 П-р 3\WindowsFormsApp1\FinanceTrackerSimple\obj\Debug\FinanceTrackerSimple.csproj.CoreCompileInputs.cache
+C:\Users\ilasa\Desktop\практички 05.02 готовые\05.01 П-р 3\WindowsFormsApp1\FinanceTrackerSimple\obj\Debug\FinanceTrackerSimple.exe
+C:\Users\ilasa\Desktop\практички 05.02 готовые\05.01 П-р 3\WindowsFormsApp1\FinanceTrackerSimple\obj\Debug\FinanceTrackerSimple.pdb
